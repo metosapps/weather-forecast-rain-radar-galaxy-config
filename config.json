@@ -2,7 +2,7 @@
   "schema_version": 1,
   "package_name": "com.weather_forecast.accurate_live_weather",
   "store": "galaxy_store",
-  "revision": 1,
+  "revision": 2,
   "android": {
     "galaxy_store": {
       "min_supported_version_code": 1,
@@ -25,27 +25,27 @@
     "subtitle": "Make your everyday forecast feel extraordinary."
   },
   "kill_switches": {
-    "ads_enabled": false,
+    "ads_enabled": true,
     "iap_enabled": true
   },
   "ads": {
-    "production_approved": false,
+    "production_approved": true,
     "interstitial_cooldown_seconds": 180,
     "app_open_cooldown_seconds": 300,
     "banner": {
-      "enabled": false,
+      "enabled": true,
       "unit_id": "ca-app-pub-4755121575074602/8987635823"
     },
     "interstitial": {
-      "enabled": false,
+      "enabled": true,
       "unit_id": "ca-app-pub-4755121575074602/7182216674"
     },
     "native": {
-      "enabled": false,
+      "enabled": true,
       "unit_id": "ca-app-pub-4755121575074602/5371824448"
     },
     "app_open": {
-      "enabled": false,
+      "enabled": true,
       "unit_id": "ca-app-pub-4755121575074602/3776705586"
     }
   },
