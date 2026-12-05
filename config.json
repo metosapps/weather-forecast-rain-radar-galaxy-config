@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "package_name": "com.weather_forecast.accurate_live_weather",
+  "store": "galaxy_store",
+  "revision": 1,
+  "android": {
+    "galaxy_store": {
+      "min_supported_version_code": 1,
+      "latest_version_code": 4,
+      "update_mode": "none"
+    }
+  },
+  "video": {
+    "enabled": true,
+    "url": "https://www.youtube.com/results?search_query=weather",
+    "title": "Weather videos"
+  },
+  "links": {
+    "privacy_policy": "https://weather-forecast-rain-radar.ais-life-5025.chatgpt.site/privacy/",
+    "terms": "https://weather-forecast-rain-radar.ais-life-5025.chatgpt.site/terms/",
+    "support_email": "apps@appsmodule.com"
+  },
+  "vip": {
+    "headline": "Your weather. Your style.",
+    "subtitle": "Make your everyday forecast feel extraordinary."
+  },
+  "kill_switches": {
+    "ads_enabled": false,
+    "iap_enabled": true
+  },
+  "ads": {
+    "production_approved": false,
+    "interstitial_cooldown_seconds": 180,
+    "app_open_cooldown_seconds": 300,
+    "banner": {
+      "enabled": false,
+      "unit_id": "ca-app-pub-4755121575074602/8987635823"
+    },
+    "interstitial": {
+      "enabled": false,
+      "unit_id": "ca-app-pub-4755121575074602/7182216674"
+    },
+    "native": {
+      "enabled": false,
+      "unit_id": "ca-app-pub-4755121575074602/5371824448"
+    },
+    "app_open": {
+      "enabled": false,
+      "unit_id": "ca-app-pub-4755121575074602/3776705586"
+    }
+  },
+  "global": {
+    "maintenance_mode": false,
+    "maintenance_message": "Weather Forecast Rain Radar is temporarily unavailable."
+  }
+}
